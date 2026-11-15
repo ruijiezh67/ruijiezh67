@@ -14,7 +14,7 @@ Skills for Claude Code that make an AI coding agent's work checkable. Install th
 | **runcard** | Before a training run or any costly command, shows every setting it will actually use and where each one came from, and asks once. |
 | **runway** | Plans your work around Claude's usage limits, so heavy tasks don't stop halfway. |
 
-notary and decoy are also contributed to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ([#1270](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1270), [#1271](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1271)).
+notary is also contributed to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ([#1270](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1270)).
 
 #### [modfence](https://github.com/ruijiezh67/modfence)
 
