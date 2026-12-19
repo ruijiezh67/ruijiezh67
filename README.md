@@ -4,21 +4,21 @@
 
 #### [ruijie_skills](https://github.com/ruijiezh67/ruijie_skills)
 
-Skills for Claude Code that make an AI coding agent's work checkable. Install them with `/plugin marketplace add ruijiezh67/ruijie_skills`.
+Claude Code is an AI assistant that reads, edits and runs code in your project. These skills are add-on instructions for it that make its work checkable. Install them with `/plugin marketplace add ruijiezh67/ruijie_skills`.
 
 | skill | what it does |
 |---|---|
-| **notary** | Every number the agent reports (accuracy, cost, test counts) needs a receipt: the file and line, the command output, or the calculation it came from. A checker verifies each one, and anything not measured is written N/A, never 0. |
-| **decoy** | Fake test data that can't be mistaken for real: every email, phone, card number, SSN and IP comes from a range reserved by a published standard, the data comes from a seeded script, and a linter checks it. |
-| **shift-change** | Hands a long session over to a fresh one: a handover with next steps, rejected paths and your corrections, then a quiz for a new agent to prove nothing was lost. |
-| **runcard** | Before a training run or any costly command, shows every setting it will actually use and where each one came from, and asks once. |
-| **runway** | Plans your work around Claude's usage limits, so heavy tasks don't stop halfway. |
+| **notary** | Every number the agent reports (accuracy, cost, test counts) must point to where it came from: a file and line, a command's output, or a calculation. A checker verifies each one, and anything not measured is written N/A, never 0. In a small test where a result was silently re-run, the agent reported the outdated number in 6 of 6 runs without notary and 0 of 6 with notary and its hooks (checks that run automatically). |
+| **decoy** | *In development.* Fake test data from ranges reserved by published standards, made by a seeded script and checked by a linter. |
+| **shift&#8209;change** | *In development.* Hands work over to your next session, or to a collaborator's agent. |
+| **runcard** | *In development.* Shows every setting a costly run will use, and asks once. |
+| **runway** | *In development.* Plans heavy work around Claude's usage limits. |
 
-notary is merged into [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/notary) ([#1270](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1270), 2026-12-11).
+Contributor to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (148k stars): authored the [notary](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/notary) skill ([merged](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1270)).
 
 #### [modfence](https://github.com/ruijiezh67/modfence)
 
-See a project as modules and prompt your coding agent about one of them; edits outside that module are blocked.
+For Python projects: maps the code as modules, keeps the coding agent inside the module a task needs, and asks instead of guessing when your request leaves a setting open.
 
 #### [can-an-agent](https://github.com/ruijiezh67/can-an-agent)
 
